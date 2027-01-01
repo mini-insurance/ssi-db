@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-31",
+  "lastFetched": "2027-01-01",
   "items": [
     {
       "date": "2026-12-31",
@@ -511,6 +511,17 @@
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5XalItRG95aGVHQUlpYnV1UHRwQzNLUmRsc3lNdlZTV2JNbi1FMEtHSDVobVQ1NUpnTXNmVVJwUzZlT0Yt?oc=5",
       "category": "業界動向",
       "companies": []
+    },
+    {
+      "date": "2026-11-09",
+      "title": "【保険窓販情報】GMO少短、死亡保障専用の保険を発売",
+      "summary": "",
+      "source": "ニッキンONLINE",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93N2JvWUpFM01jZC1LYUlqUlhGbGRmbzBOZ2l4cFpHUFBKMDBrZFFtNHl0ZFJKem1ib2d6SERTU3hKeWZlOEp1RmpKTkJxWkEyblR0M3IzQTQ4eHMyci05eXNpV1pyZlpUalE?oc=5",
+      "category": "新商品",
+      "companies": [
+        "GMO少額短期保険"
+      ]
     },
     {
       "date": "2026-11-09",
@@ -3817,6 +3828,15 @@
       "companies": [
         "ミカタ少額短期保険"
       ]
+    },
+    {
+      "date": "2026-04-28",
+      "title": "【ミニ保険】少額短期保険（ミニ���険）の「商品説明会」を開催します",
+      "summary": "",
+      "source": "PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42aUNXajNzUzNVc3poNWNnaDJnSnplVERkam9LZTJmblZFbHVwX2lRTmlBWEhjRjJJU1MzVWJMWUFpRUJMbHVrM1FqMHlMX2lxc0E5R1VzYXVIaWxEVzBBbXdKYzd6ODhQaUMw?oc=5",
+      "category": "業界動向",
+      "companies": []
     },
     {
       "date": "2026-04-28",
