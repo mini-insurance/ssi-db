@@ -1,6 +1,17 @@
 {
-  "lastFetched": "2027-01-01",
+  "lastFetched": "2027-01-02",
   "items": [
+    {
+      "date": "2027-01-01",
+      "title": "鎌倉新書子会社のベル少額短期保険で不正アクセス、延べ約9万6千人分の情報漏えいのおそれ",
+      "summary": "",
+      "source": "サイバーセキュリティ.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mdTJjS1R5dUNqc3NzZFdFVG1USEszVWpuNDBoNGNTdVo1SGRZdVF3MDFKTEpQUUZOZnBvOFQ2S1kwdWpIUFdzQ3RUVGV1a1U2ZHc?oc=5",
+      "category": "M&A",
+      "companies": [
+        "ベル少額短期保険"
+      ]
+    },
     {
       "date": "2026-12-31",
       "title": "鎌倉新書子会社のベル少額短期保険にサイバー攻撃、延べ約9万6千人分の個人情報漏洩の恐れ 契約情報や支部向けサイトのパスワードも対象",
